@@ -1,0 +1,4 @@
+google.com
+github.com
+facebook.com
+192.168.1.254
